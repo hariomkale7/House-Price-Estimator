@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Banglore Home Price Estimator</title>
+  <link rel="stylesheet" href="app.css">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+
+  <!-- 🌇 HERO SECTION -->
+  <section class="hero">
+    <div class="overlay"></div>
+    <div class="hero-content">
+      <h1>🏠 Welcome to Banglore Home Price Estimator</h1>
+      <p>
+       Experience the power of Artificial Intelligence in real estate valuation.
+    Our smart model predicts Bangalore home prices instantly — accurate, transparent, and easy to use.
+      </p>
+      <button onclick="scrollToEstimator()" class="hero-btn">Estimate Your Home Price</button>
+    </div>
+  </section>
+
+  <!-- 💰 PRICE ESTIMATOR SECTION -->
+  <section id="estimator" class="form-section">
+    <h1 class="section-title">🔍 Estimate Your Home Value</h1>
+    <p class="section-desc">Enter your property details below to calculate an estimated price based on real Bangalore data.</p>
+
+    <form class="form">
+      <h2>Area (Square Feet)</h2>
+      <input class="area" type="text" id="uiSqft" name="Squareft" value="1000">
+
+      <h2>BHK</h2>
+      <div class="switch-field">
+        <input type="radio" id="radio-bhk-1" name="uiBHK" value="1"/>
+        <label for="radio-bhk-1">1</label>
+        <input type="radio" id="radio-bhk-2" name="uiBHK" value="2" checked/>
+        <label for="radio-bhk-2">2</label>
+        <input type="radio" id="radio-bhk-3" name="uiBHK" value="3"/>
+        <label for="radio-bhk-3">3</label>
+        <input type="radio" id="radio-bhk-4" name="uiBHK" value="4"/>
+        <label for="radio-bhk-4">4</label>
+        <input type="radio" id="radio-bhk-5" name="uiBHK" value="5"/>
+        <label for="radio-bhk-5">5</label>
+      </div>
+
+      <h2>Bath</h2>
+      <div class="switch-field">
+        <input type="radio" id="radio-bath-1" name="uiBathrooms" value="1"/>
+        <label for="radio-bath-1">1</label>
+        <input type="radio" id="radio-bath-2" name="uiBathrooms" value="2" checked/>
+        <label for="radio-bath-2">2</label>
+        <input type="radio" id="radio-bath-3" name="uiBathrooms" value="3"/>
+        <label for="radio-bath-3">3</label>
+        <input type="radio" id="radio-bath-4" name="uiBathrooms" value="4"/>
+        <label for="radio-bath-4">4</label>
+        <input type="radio" id="radio-bath-5" name="uiBathrooms" value="5"/>
+        <label for="radio-bath-5">5</label>
+      </div>
+
+      <h2>Location</h2>
+      <div>
+        <select class="location" id="uiLocations">
+          <option value="" disabled selected>Choose a Location</option>
+        </select>
+      </div>
+
+      <button class="submit" onclick="onClickedEstimatePrice()" type="button">Estimate Price</button>
+      <div id="uiEstimatedPrice" class="result"><h2></h2></div>
+    </form>
+  </section>
+
+  <!-- 🧾 ABOUT SECTION -->
+  <section class="about">
+    <h1>About This Project</h1>
+    <p>
+      This web app predicts real estate prices in Bangalore using advanced Machine Learning models trained on real housing data.  
+      It’s designed to give home buyers, sellers, and agents an accurate estimate of property values based on local trends.
+    </p>
+  </section>
+
+  <!-- ⚡ FOOTER -->
+  <footer>
+    <p>Made by <strong>Hariom Kale</strong></p>
+    <p>📍 Powered by Flask | Machine Learning | HTML | CSS | JS</p>
+    <p>© 2025 Banglore Home Price Predictor</p>
+  </footer>
+
+</body>
+</html>

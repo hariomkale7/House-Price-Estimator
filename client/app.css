@@ -1,0 +1,206 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+body, html {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  scroll-behavior: smooth;
+}
+
+/* 🌇 HERO SECTION */
+.hero {
+  position: relative;
+  height: 100vh;
+  background: url('https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-align: center;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  backdrop-filter: blur(4px);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 650px;
+  animation: fadeIn 1.8s ease;
+}
+
+.hero-content h1 {
+  font-size: 2.8rem;
+  margin-bottom: 15px;
+}
+
+.hero-content p {
+  font-size: 1.1rem;
+  margin-bottom: 30px;
+  line-height: 1.6;
+}
+
+.hero-btn {
+  background: linear-gradient(90deg, #43e97b, #38f9d7);
+  color: #fff;
+  border: none;
+  padding: 14px 30px;
+  border-radius: 30px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hero-btn:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(67, 233, 123, 0.5);
+}
+
+/* 💰 FORM SECTION */
+.form-section {
+  padding: 60px 0;
+  background: #f8fafd;
+  text-align: center;
+}
+
+.section-title {
+  font-size: 2rem;
+  color: #222;
+}
+
+.section-desc {
+  color: #555;
+  max-width: 600px;
+  margin: 10px auto 40px;
+  font-size: 1rem;
+}
+
+.form {
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 6px 25px rgba(0,0,0,0.1);
+  width: 340px;
+  margin: 30px auto;
+  padding: 25px;
+  transition: transform 0.3s ease;
+  animation: fadeIn 1.2s ease;
+}
+
+.form:hover {
+  transform: translateY(-5px);
+}
+
+h2 {
+  font-size: 18px;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.area, .location {
+  width: 85%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  margin-bottom: 15px;
+  outline: none;
+  font-size: 15px;
+}
+
+.submit {
+  background: linear-gradient(90deg, #43e97b, #38f9d7);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  width: 85%;
+  padding: 10px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.submit:hover {
+  background: linear-gradient(90deg, #3be38a, #2fe8b7);
+  transform: translateY(-2px);
+}
+
+.result {
+  margin-top: 20px;
+  background: #e8f9f1;
+  border-radius: 8px;
+  padding: 10px;
+  font-weight: 600;
+  color: #2f9e44;
+}
+
+/* Switch field styling */
+.switch-field {
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+  margin-bottom: 20px;
+}
+
+.switch-field input {
+  display: none;
+}
+
+.switch-field label {
+  background-color: #e4e4e4;
+  color: #444;
+  padding: 8px 15px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+
+.switch-field input:checked + label {
+  background: linear-gradient(90deg, #43e97b, #38f9d7);
+  color: white;
+}
+
+/* ℹ️ ABOUT SECTION */
+.about {
+  padding: 70px 20px;
+  background: #fff;
+  text-align: center;
+}
+
+.about h1 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+}
+
+.about p {
+  max-width: 700px;
+  margin: auto;
+  color: #555;
+  line-height: 1.7;
+  font-size: 1rem;
+}
+
+/* ⚡ FOOTER */
+footer {
+  background: #111;
+  color: #aaa;
+  text-align: center;
+  padding: 30px 10px;
+  font-size: 14px;
+}
+
+footer p {
+  margin: 5px;
+}
+
+footer strong {
+  color: #43e97b;
+}
+
+/* ✨ Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
